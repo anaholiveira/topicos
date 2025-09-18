@@ -8,12 +8,12 @@ describe("Meus primeiros testes", () => {
     });
 
     it("Deve retornar testar objeto usando operadores diferentes", () => {
-        const obj1 = {atributo: 1, atributo: 2}
-        expect (obj1).toEqual({atributo: 1, atributo: 2});
+        const obj1 = {atributo1: 1, atributo: 2}
+        expect (obj1).toEqual({atributo1: 1, atributo: 2});
         expect (obj1).toHaveProperty('atributo1');
         expect (obj1).not.toHaveProperty("nome");
         expect (obj1).toHaveProperty('atributo',2);
-        expect (obj1. atributo).toBe(2);
+        expect (obj1.atributo).toBe(2);
     });
 
     it("Deve retornar se a string existe na palavra teste com o toMatch", () => {
